@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11723.189
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "libt", "libt.vcxproj", "{402630E5-6A95-7295-7E90-0A71ECD5C668}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{CF02C1BA-6A21-4D63-B816-89320F49CE6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Debug|x64.ActiveCfg = Debug|x64
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Debug|x64.Build.0 = Debug|x64
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Debug|x86.ActiveCfg = Debug|Win32
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Debug|x86.Build.0 = Debug|Win32
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Release|x64.ActiveCfg = Release|x64
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Release|x64.Build.0 = Release|x64
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Release|x86.ActiveCfg = Release|Win32
+		{402630E5-6A95-7295-7E90-0A71ECD5C668}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F0B564A-1115-4151-A49D-BB79C2E876EA}
+	EndGlobalSection
+EndGlobal

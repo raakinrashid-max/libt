@@ -1,0 +1,5 @@
+ADMIN|admin|admin123|Default Admin
+EMPLOYEE|emp|emp123|Default Employee
+MEMBER|member|member123|Default Member
+MEMBER|ra|ra|ra
+MEMBER|red|res|red
